@@ -1,5 +1,13 @@
+# Python
 venv/
 __pycache__/
-*.sqlite3
 *.pyc
+
+# Django
+db.sqlite3
+/media/
 *.log
+
+# Node
+node_modules/
+build/
